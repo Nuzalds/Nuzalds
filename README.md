@@ -33,7 +33,12 @@
 
 ## 📫 Contact Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vanuzalds-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vanuzalds)  
+<a href="https://www.linkedin.com/in/vanuza-santos-51523721?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+  <button style="background-color: #0077b5; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
+    LinkedIn
+  </button>
+</a>
+
 ✉️ [vanuzalds@outlook.com](mailto:vanuzalds@outlook.com)
 
 ---
