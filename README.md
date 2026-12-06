@@ -22,14 +22,13 @@
 
 ## 📈 GitHub Stats
 
-![Vanuza's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nuzalds&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nuzalds&layout=compact&theme=transparent)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Nuzalds&theme=transparent&hide_border=true)
 
 ---
 
-## 🏆 GitHub Trophies
+## 👀 Profile Views
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Nuzalds&theme=onedark)
+![Profile Views](https://komarev.com/ghpvc/?username=Nuzalds&color=blue&style=for-the-badge)
 
 ---
 
