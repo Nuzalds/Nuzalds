@@ -20,6 +20,17 @@
 
 ---
 
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Link |
+|---|---|---|
+| 🧮 Calculadora de Bitcoin | Calcula quanto de BTC dá para comprar com reais, com cotação em tempo real | [Ver no ar](https://nuzalds.github.io/bitcoin-calculator/) |
+| 🐰 Coelhos Malvados — Damas | Jogo de damas com peças em formato de coelhos | [Ver no ar](https://nuzalds.github.io/coelhosmalvados.damas/) |
+| 🌍 Guia de Cidades | Guia de viagens feito em Angular | [Ver no ar](https://nuzalds.github.io/guia-cidades-angular/) |
+| 🏦 Simulador Bancário | Simulador de login e transferência (Pix, TED e DOC) feito em Angular | [Ver no ar](https://nuzalds.github.io/TesteTuringItau/) |
+
+---
+
 ## 📈 GitHub Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Nuzalds&theme=transparent&hide_border=true)
@@ -29,6 +40,16 @@
 ## 👀 Profile Views
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nuzalds&color=blue&style=for-the-badge)
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nuzalds/Nuzalds/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nuzalds/Nuzalds/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Nuzalds/Nuzalds/output/github-contribution-grid-snake.svg">
+</picture>
 
 ---
 
