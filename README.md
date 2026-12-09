@@ -79,6 +79,16 @@
 <p><code>Angular</code> <code>TypeScript</code></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Nuzalds/voice-music-assistant">🎙️ Voice Music Assistant</a></h3>
+<p>Voice-controlled music assistant in Portuguese, with OpenAI answers, YouTube/Spotify and voice calculator</p>
+<p><a href="https://github.com/Nuzalds/voice-music-assistant">Repository</a></p>
+<p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ---
@@ -201,6 +211,16 @@
 <p><code>Angular</code> <code>TypeScript</code></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Nuzalds/voice-music-assistant">🎙️ Assistente de Voz e Música</a></h3>
+<p>Assistente de música por voz em português, com respostas da OpenAI, YouTube/Spotify e calculadora por voz</p>
+<p><a href="https://github.com/Nuzalds/voice-music-assistant">Repositório</a></p>
+<p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ---
@@ -321,6 +341,16 @@
 <p>Simulador de inicio de sesión y transferencias (Pix, TED y DOC) hecho con Angular</p>
 <p><a href="https://nuzalds.github.io/TesteTuringItau/">Ver demo</a></p>
 <p><code>Angular</code> <code>TypeScript</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Nuzalds/voice-music-assistant">🎙️ Asistente de Voz y Música</a></h3>
+<p>Asistente de música por voz en portugués, con respuestas de OpenAI, YouTube/Spotify y calculadora por voz</p>
+<p><a href="https://github.com/Nuzalds/voice-music-assistant">Repositorio</a></p>
+<p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
