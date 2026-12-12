@@ -87,6 +87,10 @@
 <p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
 </td>
 <td width="50%" valign="top">
+<h3><a href="https://toca-do-coelho-3cry.onrender.com">🐰 Toca do Coelho</a></h3>
+<p>3D multiplayer game: rabbits collect carrots, the shaman helps with planks and boxes across 7 maps</p>
+<p><a href="https://toca-do-coelho-3cry.onrender.com">Play now</a></p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Three.js</code> <code>WebSocket</code> <code>MongoDB</code></p>
 </td>
 </tr>
 </table>
@@ -219,6 +223,10 @@
 <p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
 </td>
 <td width="50%" valign="top">
+<h3><a href="https://toca-do-coelho-3cry.onrender.com">🐰 Toca do Coelho</a></h3>
+<p>Jogo multiplayer 3D: coelhos pegam cenouras, o xamã ajuda com tábuas e caixas em 7 mapas</p>
+<p><a href="https://toca-do-coelho-3cry.onrender.com">Jogar agora</a></p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Three.js</code> <code>WebSocket</code> <code>MongoDB</code></p>
 </td>
 </tr>
 </table>
@@ -351,6 +359,10 @@
 <p><code>Node.js</code> <code>Express</code> <code>OpenAI</code></p>
 </td>
 <td width="50%" valign="top">
+<h3><a href="https://toca-do-coelho-3cry.onrender.com">🐰 Toca do Coelho</a></h3>
+<p>Juego multijugador 3D: conejos recogen zanahorias, el chamán ayuda con tablas y cajas en 7 mapas</p>
+<p><a href="https://toca-do-coelho-3cry.onrender.com">Jugar ahora</a></p>
+<p><code>JavaScript</code> <code>Node.js</code> <code>Three.js</code> <code>WebSocket</code> <code>MongoDB</code></p>
 </td>
 </tr>
 </table>
