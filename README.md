@@ -118,6 +118,18 @@
 
 ---
 
+## 💼 Client Work
+
+### ❄️ Atmos One — Air Conditioning Website
+Complete responsive website built for an air conditioning company: services, before/after gallery, tips, and a quote form that sends everything to WhatsApp, with postal code lookup and field validation. PT/EN/ES translator, Brazilian Sign Language (Libras) accessibility and SEO. Also created the Instagram posts and stories kit.
+
+<p><a href="https://tinyurl.com/atmosoneclimatizacao">Visit the website</a></p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Responsive Design</code> <code>SEO</code> <code>Accessibility</code></p>
+
+> Presentation only — client data and service photos are not published here.
+
+---
+
 ## 📈 GitHub Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Nuzalds&theme=transparent&hide_border=true)
@@ -275,6 +287,18 @@
 
 ---
 
+## 💼 Trabalho para Cliente
+
+### ❄️ Atmos One — Site de Ar-Condicionado
+Site completo e responsivo criado para uma empresa de ar-condicionado: serviços, antes e depois, dicas e formulário de orçamento que envia tudo para o WhatsApp, com busca de CEP e validação de campos. Tradutor PT/EN/ES, acessibilidade em Libras e SEO. Também criei o kit de posts e stories para o Instagram.
+
+<p><a href="https://tinyurl.com/atmosoneclimatizacao">Visitar o site</a></p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Design Responsivo</code> <code>SEO</code> <code>Acessibilidade</code></p>
+
+> Só apresentação — dados do cliente e fotos dos serviços não são publicados aqui.
+
+---
+
 ## 📈 Estatísticas do GitHub
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Nuzalds&theme=transparent&hide_border=true)
@@ -429,6 +453,18 @@
 </table>
 
 > Código fuente cerrado por decisión de la autora — aquí queda solo la presentación y los enlaces para jugar.
+
+---
+
+## 💼 Trabajo para Cliente
+
+### ❄️ Atmos One — Sitio de Aire Acondicionado
+Sitio completo y responsivo creado para una empresa de aire acondicionado: servicios, antes y después, consejos y formulario de presupuesto que envía todo a WhatsApp, con búsqueda de código postal y validación de campos. Traductor PT/EN/ES, accesibilidad en Lengua de Señas Brasileña (Libras) y SEO. También creé el kit de publicaciones e historias para Instagram.
+
+<p><a href="https://tinyurl.com/atmosoneclimatizacao">Visitar el sitio</a></p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Diseño Responsivo</code> <code>SEO</code> <code>Accesibilidad</code></p>
+
+> Solo presentación — los datos del cliente y las fotos de los servicios no se publican aquí.
 
 ---
 
