@@ -126,7 +126,14 @@ Complete responsive website built for an air conditioning company: services, bef
 <p><a href="https://tinyurl.com/atmosoneclimatizacao">Visit the website</a></p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Responsive Design</code> <code>SEO</code> <code>Accessibility</code></p>
 
-> Presentation only — client data and service photos are not published here.
+<p align="center">
+<img src="imagens/atmos-one-instalacao.svg" width="24%" alt="Atmos One installation - watermarked portfolio photo" />
+<img src="imagens/atmos-one-filtro-antes.svg" width="24%" alt="Atmos One filter before cleaning - watermarked portfolio photo" />
+<img src="imagens/atmos-one-filtro-depois.svg" width="24%" alt="Atmos One filter after cleaning - watermarked portfolio photo" />
+<img src="imagens/atmos-one-cassete-depois.svg" width="24%" alt="Atmos One cassette after cleaning - watermarked portfolio photo" />
+</p>
+
+> Presentation only — photos are watermarked and client data is not published here.
 
 ---
 
@@ -295,7 +302,14 @@ Site completo e responsivo criado para uma empresa de ar-condicionado: serviços
 <p><a href="https://tinyurl.com/atmosoneclimatizacao">Visitar o site</a></p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Design Responsivo</code> <code>SEO</code> <code>Acessibilidade</code></p>
 
-> Só apresentação — dados do cliente e fotos dos serviços não são publicados aqui.
+<p align="center">
+<img src="imagens/atmos-one-instalacao.svg" width="24%" alt="Atmos One installation - foto de portfólio com marca d'água" />
+<img src="imagens/atmos-one-filtro-antes.svg" width="24%" alt="Atmos One filter before cleaning - foto de portfólio com marca d'água" />
+<img src="imagens/atmos-one-filtro-depois.svg" width="24%" alt="Atmos One filter after cleaning - foto de portfólio com marca d'água" />
+<img src="imagens/atmos-one-cassete-depois.svg" width="24%" alt="Atmos One cassette after cleaning - foto de portfólio com marca d'água" />
+</p>
+
+> Só apresentação — fotos com marca d'água e dados do cliente não são publicados aqui.
 
 ---
 
@@ -464,7 +478,14 @@ Sitio completo y responsivo creado para una empresa de aire acondicionado: servi
 <p><a href="https://tinyurl.com/atmosoneclimatizacao">Visitar el sitio</a></p>
 <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Diseño Responsivo</code> <code>SEO</code> <code>Accesibilidad</code></p>
 
-> Solo presentación — los datos del cliente y las fotos de los servicios no se publican aquí.
+<p align="center">
+<img src="imagens/atmos-one-instalacao.svg" width="24%" alt="Atmos One installation - foto de portafolio con marca de agua" />
+<img src="imagens/atmos-one-filtro-antes.svg" width="24%" alt="Atmos One filter before cleaning - foto de portafolio con marca de agua" />
+<img src="imagens/atmos-one-filtro-depois.svg" width="24%" alt="Atmos One filter after cleaning - foto de portafolio con marca de agua" />
+<img src="imagens/atmos-one-cassete-depois.svg" width="24%" alt="Atmos One cassette after cleaning - foto de portafolio con marca de agua" />
+</p>
+
+> Solo presentación — fotos con marca de agua y los datos del cliente no se publican aquí.
 
 ---
 
