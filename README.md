@@ -103,13 +103,13 @@
 <h3><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">🐉 Crie o Seu Dragão</a></h3>
 <p>You are the dragon: hatch as a baby, fly the islands, grow into a giant adult, equip armor, face bosses and duel in PvP. Saved progress, levels up to 100.</p>
 <p><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">Play on Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">🐰 Toca do Coelho</a></h3>
 <p>Multiplayer: rabbits collect carrots and reach the burrow while the shaman helps the team. 48 maps across 4 themes, skin shop and saved progress.</p>
 <p><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">Play on Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 </tr>
 </table>
@@ -260,13 +260,13 @@
 <h3><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">🐉 Crie o Seu Dragão</a></h3>
 <p>Você é o dragão: nasce bebê no ninho, voa pelas ilhas, cresce até adulto gigante, equipa armaduras, enfrenta bosses e duela no PvP. Progresso salvo, nível até 100.</p>
 <p><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">Jogar no Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">🐰 Toca do Coelho</a></h3>
 <p>Multiplayer: coelhos pegam cenouras e entram na toca, o xamã ajuda o time. 48 mapas em 4 temas, loja de skins e progresso salvo.</p>
 <p><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">Jogar no Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 </tr>
 </table>
@@ -417,13 +417,13 @@
 <h3><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">🐉 Crie o Seu Dragão</a></h3>
 <p>Eres el dragón: naces bebé, vuelas por las islas, creces hasta adulto gigante, equipas armaduras, enfrentas jefes y duelas en PvP. Progreso guardado, nivel hasta 100.</p>
 <p><a href="https://www.roblox.com/pt/games/78581966855206/Crie-o-seu-Drag-o">Jugar en Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">🐰 Toca do Coelho</a></h3>
 <p>Multijugador: los conejos recogen zanahorias y entran en la madriguera, el chamán ayuda al equipo. 48 mapas en 4 temas, tienda de skins y progreso guardado.</p>
 <p><a href="https://www.roblox.com/pt/games/102942124973456/Toca-do-Coelho">Jugar en Roblox</a></p>
-<p><code>Roblox Studio</code> <code>Luau</code> <code>Game Design</code></p>
+<p><code>Roblox Studio</code> <code>Luau</code> <code>Meshy</code> <code>Tripo</code> <code>Blender</code> <code>Game Design</code></p>
 </td>
 </tr>
 </table>
