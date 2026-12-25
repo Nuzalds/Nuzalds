@@ -35,6 +35,24 @@
 
 ---
 
+---
+
+## 🎓 My Online Course — CodeQuest
+
+<div align="center">
+
+### 🚀 [CodeQuest — codequestcursos.com.br](https://codequestcursos.com.br)
+
+**Learn programming, technology and sales by building real projects** — in Portuguese and English, with quizzes, smart review, code editor, final exams and certificates with QR verification.
+
+[![Visit CodeQuest](https://img.shields.io/badge/🎓_Visit_CodeQuest-codequestcursos.com.br-7C3AED?style=for-the-badge)](https://codequestcursos.com.br)
+
+</div>
+
+> Presentation only — the course source code is closed by the author's decision.
+
+---
+
 ## 🚀 Technologies & Tools
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
@@ -211,6 +229,24 @@ Complete responsive website built for an air conditioning company: services, bef
 
 ---
 
+---
+
+## 🎓 Meu Curso Online — CodeQuest
+
+<div align="center">
+
+### 🚀 [CodeQuest — codequestcursos.com.br](https://codequestcursos.com.br)
+
+**Aprenda programação, tecnologia e vendas criando projetos de verdade** — em português e inglês, com quiz, revisão inteligente, editor de código, prova final e certificado com verificação por QR.
+
+[![Visitar o CodeQuest](https://img.shields.io/badge/🎓_Visitar_o_CodeQuest-codequestcursos.com.br-7C3AED?style=for-the-badge)](https://codequestcursos.com.br)
+
+</div>
+
+> Só apresentação — o código-fonte do curso é fechado por decisão da autora.
+
+---
+
 ## 🚀 Tecnologias e Ferramentas
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
@@ -384,6 +420,24 @@ Site completo e responsivo criado para uma empresa de ar-condicionado: serviços
 💼 Experiencia en **ventas digitales** y atención al cliente omnicanal  
 💻 Apasionada por la **tecnología**, la **comunicación**, las **personas** y los **juegos**  
 📍 Vivo en Osasco, São Paulo, Brasil
+
+---
+
+---
+
+## 🎓 Mi Curso Online — CodeQuest
+
+<div align="center">
+
+### 🚀 [CodeQuest — codequestcursos.com.br](https://codequestcursos.com.br)
+
+**Aprende programación, tecnología y ventas creando proyectos reales** — en portugués e inglés, con cuestionarios, repaso inteligente, editor de código, examen final y certificado con verificación por QR.
+
+[![Visitar CodeQuest](https://img.shields.io/badge/🎓_Visitar_CodeQuest-codequestcursos.com.br-7C3AED?style=for-the-badge)](https://codequestcursos.com.br)
+
+</div>
+
+> Solo presentación — el código fuente del curso es cerrado por decisión de la autora.
 
 ---
 
